@@ -43,156 +43,144 @@
 22 verbose addNameTag registry:https://registry.npmjs.org/@types%2fnode not in flight; fetching
 23 verbose request uri https://registry.npmjs.org/@types%2fnode
 24 verbose request no auth needed
-25 info attempt registry request try #1 at 9:34:52 AM
-26 verbose request id a85cee79ac144341
-27 verbose etag W/"6d5efc53f4ee9c61c58c598ce19ee1d5"
-28 verbose lastModified Tue, 01 Jul 2025 20:03:33 GMT
+25 info attempt registry request try #1 at 9:50:55 AM
+26 verbose request id d7ffd1848ab472de
+27 verbose etag W/"47ef1c69c1bc36f23b05219cf660cc38"
+28 verbose lastModified Thu, 12 Mar 2026 15:48:20 GMT
 29 http request GET https://registry.npmjs.org/@types%2fnode
-30 http 200 https://registry.npmjs.org/@types%2fnode
+30 http 304 https://registry.npmjs.org/@types%2fnode
 31 verbose headers {
-31 verbose headers   date: 'Wed, 01 Apr 2026 08:34:53 GMT',
-31 verbose headers   'content-type': 'application/json',
-31 verbose headers   'transfer-encoding': 'chunked',
+31 verbose headers   date: 'Wed, 01 Apr 2026 08:50:55 GMT',
 31 verbose headers   connection: 'keep-alive',
-31 verbose headers   'content-encoding': 'gzip',
-31 verbose headers   'cf-ray': '9e5641d9bb38b3b7-MAN',
+31 verbose headers   server: 'cloudflare',
+31 verbose headers   'cf-ray': '9e565957fe73b134-MAN',
 31 verbose headers   'cf-cache-status': 'HIT',
 31 verbose headers   'access-control-allow-origin': '*',
-31 verbose headers   age: '130',
+31 verbose headers   age: '192',
 31 verbose headers   'cache-control': 'public, max-age=300',
-31 verbose headers   etag: 'W/"47ef1c69c1bc36f23b05219cf660cc38"',
+31 verbose headers   etag: '"47ef1c69c1bc36f23b05219cf660cc38"',
 31 verbose headers   'last-modified': 'Thu, 12 Mar 2026 15:48:20 GMT',
-31 verbose headers   vary: 'accept-encoding, accept',
+31 verbose headers   vary: 'Accept-Encoding',
 31 verbose headers   'set-cookie': [
-31 verbose headers     '_cfuvid=atL2URTfZl4PPx1630m5my..4ZJOA3YDbI1Z4hgp0KU-1775032493272-0.0.1.1-604800000; path=/; domain=.npmjs.org; HttpOnly; Secure; SameSite=None'
-31 verbose headers   ],
-31 verbose headers   server: 'cloudflare'
+31 verbose headers     '_cfuvid=zqm..0lITP1VG9W5xAogi1w2GA9U_H1xBeCfoKIzITs-1775033455395-0.0.1.1-604800000; path=/; domain=.npmjs.org; HttpOnly; Secure; SameSite=None'
+31 verbose headers   ]
 31 verbose headers }
 32 silly get cb [
-32 silly get   200,
+32 silly get   304,
 32 silly get   {
-32 silly get     date: 'Wed, 01 Apr 2026 08:34:53 GMT',
-32 silly get     'content-type': 'application/json',
-32 silly get     'transfer-encoding': 'chunked',
+32 silly get     date: 'Wed, 01 Apr 2026 08:50:55 GMT',
 32 silly get     connection: 'keep-alive',
-32 silly get     'content-encoding': 'gzip',
-32 silly get     'cf-ray': '9e5641d9bb38b3b7-MAN',
+32 silly get     server: 'cloudflare',
+32 silly get     'cf-ray': '9e565957fe73b134-MAN',
 32 silly get     'cf-cache-status': 'HIT',
 32 silly get     'access-control-allow-origin': '*',
-32 silly get     age: '130',
+32 silly get     age: '192',
 32 silly get     'cache-control': 'public, max-age=300',
-32 silly get     etag: 'W/"47ef1c69c1bc36f23b05219cf660cc38"',
+32 silly get     etag: '"47ef1c69c1bc36f23b05219cf660cc38"',
 32 silly get     'last-modified': 'Thu, 12 Mar 2026 15:48:20 GMT',
-32 silly get     vary: 'accept-encoding, accept',
+32 silly get     vary: 'Accept-Encoding',
 32 silly get     'set-cookie': [
-32 silly get       '_cfuvid=atL2URTfZl4PPx1630m5my..4ZJOA3YDbI1Z4hgp0KU-1775032493272-0.0.1.1-604800000; path=/; domain=.npmjs.org; HttpOnly; Secure; SameSite=None'
-32 silly get     ],
-32 silly get     server: 'cloudflare'
+32 silly get       '_cfuvid=zqm..0lITP1VG9W5xAogi1w2GA9U_H1xBeCfoKIzITs-1775033455395-0.0.1.1-604800000; path=/; domain=.npmjs.org; HttpOnly; Secure; SameSite=None'
+32 silly get     ]
 32 silly get   }
 32 silly get ]
-33 verbose get saving @types/node to /Users/chris.crawford/.npm/registry.npmjs.org/_40types_252fnode/.cache.json
-34 verbose correctMkdir /Users/chris.crawford/.npm correctMkdir not in flight; initializing
-35 silly addNameTag next cb for @types/node with tag latest
-36 silly addNamed @types/node@25.5.0
-37 verbose addNamed "25.5.0" is a plain semver version for @types/node
-38 silly mapToRegistry name @types/node
-39 silly mapToRegistry scope (from package name) @types
-40 verbose mapToRegistry no registry URL found in name for scope @types
-41 silly mapToRegistry using default registry
-42 silly mapToRegistry registry https://registry.npmjs.org/
-43 silly mapToRegistry data Result {
-43 silly mapToRegistry   raw: '@types/node',
-43 silly mapToRegistry   scope: '@types',
-43 silly mapToRegistry   name: '@types/node',
-43 silly mapToRegistry   rawSpec: '',
-43 silly mapToRegistry   spec: 'latest',
-43 silly mapToRegistry   type: 'tag'
-43 silly mapToRegistry }
-44 silly mapToRegistry uri https://registry.npmjs.org/@types%2fnode
-45 verbose addRemoteTarball https://registry.npmjs.org/@types/node/-/node-25.5.0.tgz not in flight; adding
-46 verbose addRemoteTarball [
-46 verbose addRemoteTarball   'https://registry.npmjs.org/@types/node/-/node-25.5.0.tgz',
-46 verbose addRemoteTarball   '5c99f37c443d9ccc4985866913f1ed364217da31'
-46 verbose addRemoteTarball ]
-47 info retry fetch attempt 1 at 9:34:53 AM
-48 info attempt registry request try #1 at 9:34:53 AM
-49 http fetch GET https://registry.npmjs.org/@types/node/-/node-25.5.0.tgz
-50 http fetch 200 https://registry.npmjs.org/@types/node/-/node-25.5.0.tgz
-51 silly fetchAndShaCheck shasum 5c99f37c443d9ccc4985866913f1ed364217da31
-52 verbose addTmpTarball /var/folders/vp/rvx46hvj4jd599md064tj_rc0000gp/T/npm-63600-ab92d398/registry.npmjs.org/_40types/node/-/node-25.5.0.tgz not in flight; adding
-53 verbose addTmpTarball already have metadata; skipping unpack for @types/node@25.5.0
-54 verbose correctMkdir /Users/chris.crawford/.npm correctMkdir not in flight; initializing
-55 silly cache afterAdd @types/node@25.5.0
-56 verbose afterAdd /Users/chris.crawford/.npm/@types/node/25.5.0/package/package.json not in flight; writing
-57 verbose correctMkdir /Users/chris.crawford/.npm correctMkdir not in flight; initializing
-58 verbose afterAdd /Users/chris.crawford/.npm/@types/node/25.5.0/package/package.json written
-59 silly install resolved [
-59 silly install resolved   {
-59 silly install resolved     name: '@types/node',
-59 silly install resolved     version: '25.5.0',
-59 silly install resolved     license: 'MIT',
-59 silly install resolved     _id: '@types/node@25.5.0',
-59 silly install resolved     maintainers: [ [Object] ],
-59 silly install resolved     contributors: [
-59 silly install resolved       [Object], [Object], [Object],
-59 silly install resolved       [Object], [Object], [Object],
-59 silly install resolved       [Object], [Object], [Object],
-59 silly install resolved       [Object], [Object], [Object],
-59 silly install resolved       [Object], [Object], [Object],
-59 silly install resolved       [Object], [Object], [Object],
-59 silly install resolved       [Object], [Object], [Object],
-59 silly install resolved       [Object], [Object], [Object]
-59 silly install resolved     ],
-59 silly install resolved     homepage: 'https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node',
-59 silly install resolved     dist: {
-59 silly install resolved       shasum: '5c99f37c443d9ccc4985866913f1ed364217da31',
-59 silly install resolved       tarball: 'https://registry.npmjs.org/@types/node/-/node-25.5.0.tgz',
-59 silly install resolved       fileCount: 106,
-59 silly install resolved       integrity: 'sha512-jp2P3tQMSxWugkCUKLRPVUpGaL5MVFwF8RDuSRztfwgN1wmqJeMSbKlnEtQqU8UrhTmzEmZdu2I6v2dpp7XIxw==',
-59 silly install resolved       signatures: [Array],
-59 silly install resolved       unpackedSize: 2401518
-59 silly install resolved     },
-59 silly install resolved     main: '',
-59 silly install resolved     types: 'index.d.ts',
-59 silly install resolved     scripts: {},
-59 silly install resolved     _npmUser: { name: 'types', email: 'ts-npm-types@microsoft.com' },
-59 silly install resolved     repository: {
-59 silly install resolved       url: 'https://github.com/DefinitelyTyped/DefinitelyTyped.git',
-59 silly install resolved       type: 'git',
-59 silly install resolved       directory: 'types/node'
-59 silly install resolved     },
-59 silly install resolved     description: 'TypeScript definitions for node',
-59 silly install resolved     directories: {},
-59 silly install resolved     _nodeVersion: '24.14.0',
-59 silly install resolved     dependencies: { 'undici-types': '~7.18.0' },
-59 silly install resolved     typesVersions: { '<=5.6': [Object], '<=5.7': [Object] },
-59 silly install resolved     _hasShrinkwrap: false,
-59 silly install resolved     peerDependencies: {},
-59 silly install resolved     typeScriptVersion: '5.2',
-59 silly install resolved     _npmOperationalInternal: {
-59 silly install resolved       tmp: 'tmp/node_25.5.0_1773330479824_0.8326919496220069',
-59 silly install resolved       host: 's3://npm-registry-packages-npm-production'
-59 silly install resolved     },
-59 silly install resolved     typesPublisherContentHash: '4b6968335abe1dc64bd6086fd546d6e9c50f986c37d49de8073f4ed1c900057c',
-59 silly install resolved     _shasum: '5c99f37c443d9ccc4985866913f1ed364217da31',
-59 silly install resolved     _resolved: 'https://registry.npmjs.org/@types/node/-/node-25.5.0.tgz',
-59 silly install resolved     _from: '@types/node@latest'
-59 silly install resolved   }
-59 silly install resolved ]
-60 info install @types/node@25.5.0 into /Users/chris.crawford/bench
-61 info installOne @types/node@25.5.0
-62 verbose installOne of @types/node to /Users/chris.crawford/bench not in flight; installing
-63 verbose correctMkdir /Users/chris.crawford/.npm/_locks correctMkdir not in flight; initializing
-64 verbose lock using /Users/chris.crawford/.npm/_locks/types-node-ddbda501fddcbac3.lock for /Users/chris.crawford/bench/node_modules/@types/node
-65 silly install write writing @types/node 25.5.0 to /Users/chris.crawford/bench/node_modules/@types/node
-66 verbose unbuild node_modules/@types/node
-67 silly gentlyRm /Users/chris.crawford/bench/node_modules/@types/node is being purged from base /Users/chris.crawford/bench
-68 verbose gentlyRm don't care about contents; nuking /Users/chris.crawford/bench/node_modules/@types/node
-69 verbose tar unpack /Users/chris.crawford/.npm/@types/node/25.5.0/package.tgz
-70 verbose tar unpacking to /Users/chris.crawford/bench/node_modules/@types/node
-71 silly gentlyRm /Users/chris.crawford/bench/node_modules/@types/node is being purged
-72 verbose gentlyRm don't care about contents; nuking /Users/chris.crawford/bench/node_modules/@types/node
-73 silly gunzTarPerm modes [ '755', '644' ]
+33 verbose etag https://registry.npmjs.org/@types%2fnode from cache
+34 verbose get saving @types/node to /Users/chris.crawford/.npm/registry.npmjs.org/_40types_252fnode/.cache.json
+35 verbose correctMkdir /Users/chris.crawford/.npm correctMkdir not in flight; initializing
+36 silly addNameTag next cb for @types/node with tag latest
+37 silly addNamed @types/node@25.5.0
+38 verbose addNamed "25.5.0" is a plain semver version for @types/node
+39 silly cache afterAdd @types/node@25.5.0
+40 verbose afterAdd /Users/chris.crawford/.npm/@types/node/25.5.0/package/package.json not in flight; writing
+41 verbose correctMkdir /Users/chris.crawford/.npm correctMkdir not in flight; initializing
+42 verbose afterAdd /Users/chris.crawford/.npm/@types/node/25.5.0/package/package.json written
+43 silly install resolved [
+43 silly install resolved   {
+43 silly install resolved     name: '@types/node',
+43 silly install resolved     version: '25.5.0',
+43 silly install resolved     license: 'MIT',
+43 silly install resolved     _id: '@types/node@25.5.0',
+43 silly install resolved     maintainers: [ [Object] ],
+43 silly install resolved     contributors: [
+43 silly install resolved       [Object], [Object], [Object],
+43 silly install resolved       [Object], [Object], [Object],
+43 silly install resolved       [Object], [Object], [Object],
+43 silly install resolved       [Object], [Object], [Object],
+43 silly install resolved       [Object], [Object], [Object],
+43 silly install resolved       [Object], [Object], [Object],
+43 silly install resolved       [Object], [Object], [Object],
+43 silly install resolved       [Object], [Object], [Object]
+43 silly install resolved     ],
+43 silly install resolved     homepage: 'https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node',
+43 silly install resolved     dist: {
+43 silly install resolved       shasum: '5c99f37c443d9ccc4985866913f1ed364217da31',
+43 silly install resolved       tarball: 'https://registry.npmjs.org/@types/node/-/node-25.5.0.tgz',
+43 silly install resolved       fileCount: 106,
+43 silly install resolved       integrity: 'sha512-jp2P3tQMSxWugkCUKLRPVUpGaL5MVFwF8RDuSRztfwgN1wmqJeMSbKlnEtQqU8UrhTmzEmZdu2I6v2dpp7XIxw==',
+43 silly install resolved       signatures: [Array],
+43 silly install resolved       unpackedSize: 2401518
+43 silly install resolved     },
+43 silly install resolved     main: '',
+43 silly install resolved     types: 'index.d.ts',
+43 silly install resolved     scripts: {},
+43 silly install resolved     _npmUser: { name: 'types', email: 'ts-npm-types@microsoft.com' },
+43 silly install resolved     repository: {
+43 silly install resolved       url: 'git+https://github.com/DefinitelyTyped/DefinitelyTyped.git',
+43 silly install resolved       type: 'git',
+43 silly install resolved       directory: 'types/node'
+43 silly install resolved     },
+43 silly install resolved     description: 'TypeScript definitions for node',
+43 silly install resolved     directories: {},
+43 silly install resolved     _nodeVersion: '24.14.0',
+43 silly install resolved     dependencies: { 'undici-types': '~7.18.0' },
+43 silly install resolved     typesVersions: { '<=5.6': [Object], '<=5.7': [Object] },
+43 silly install resolved     _hasShrinkwrap: false,
+43 silly install resolved     peerDependencies: {},
+43 silly install resolved     typeScriptVersion: '5.2',
+43 silly install resolved     _npmOperationalInternal: {
+43 silly install resolved       tmp: 'tmp/node_25.5.0_1773330479824_0.8326919496220069',
+43 silly install resolved       host: 's3://npm-registry-packages-npm-production'
+43 silly install resolved     },
+43 silly install resolved     typesPublisherContentHash: '4b6968335abe1dc64bd6086fd546d6e9c50f986c37d49de8073f4ed1c900057c',
+43 silly install resolved     _shasum: '5c99f37c443d9ccc4985866913f1ed364217da31',
+43 silly install resolved     _resolved: 'https://registry.npmjs.org/@types/node/-/node-25.5.0.tgz',
+43 silly install resolved     _from: '@types/node@latest',
+43 silly install resolved     bugs: {
+43 silly install resolved       url: 'https://github.com/DefinitelyTyped/DefinitelyTyped/issues'
+43 silly install resolved     },
+43 silly install resolved     readme: 'ERROR: No README data found!'
+43 silly install resolved   }
+43 silly install resolved ]
+44 info install @types/node@25.5.0 into /Users/chris.crawford/bench
+45 info installOne @types/node@25.5.0
+46 verbose installOne of @types/node to /Users/chris.crawford/bench not in flight; installing
+47 verbose correctMkdir /Users/chris.crawford/.npm/_locks correctMkdir not in flight; initializing
+48 verbose lock using /Users/chris.crawford/.npm/_locks/types-node-ddbda501fddcbac3.lock for /Users/chris.crawford/bench/node_modules/@types/node
+49 silly install write writing @types/node 25.5.0 to /Users/chris.crawford/bench/node_modules/@types/node
+50 verbose unbuild node_modules/@types/node
+51 silly gentlyRm /Users/chris.crawford/bench/node_modules/@types/node is being purged from base /Users/chris.crawford/bench
+52 verbose gentlyRm don't care about contents; nuking /Users/chris.crawford/bench/node_modules/@types/node
+53 verbose tar unpack /Users/chris.crawford/.npm/@types/node/25.5.0/package.tgz
+54 verbose tar unpacking to /Users/chris.crawford/bench/node_modules/@types/node
+55 silly gentlyRm /Users/chris.crawford/bench/node_modules/@types/node is being purged
+56 verbose gentlyRm don't care about contents; nuking /Users/chris.crawford/bench/node_modules/@types/node
+57 silly gunzTarPerm modes [ '755', '644' ]
+58 silly gunzTarPerm extractEntry
+59 silly gunzTarPerm extractEntry
+60 silly gunzTarPerm extractEntry
+61 silly gunzTarPerm extractEntry
+62 silly gunzTarPerm extractEntry
+63 silly gunzTarPerm extractEntry
+64 silly gunzTarPerm extractEntry
+65 silly gunzTarPerm extractEntry
+66 silly gunzTarPerm extractEntry
+67 silly gunzTarPerm extractEntry
+68 silly gunzTarPerm extractEntry
+69 silly gunzTarPerm extractEntry
+70 silly gunzTarPerm extractEntry
+71 silly gunzTarPerm extractEntry
+72 silly gunzTarPerm extractEntry
+73 silly gunzTarPerm extractEntry
 74 silly gunzTarPerm extractEntry
 75 silly gunzTarPerm extractEntry
 76 silly gunzTarPerm extractEntry
@@ -283,40 +271,24 @@
 161 silly gunzTarPerm extractEntry
 162 silly gunzTarPerm extractEntry
 163 silly gunzTarPerm extractEntry
-164 silly gunzTarPerm extractEntry
-165 silly gunzTarPerm extractEntry
-166 silly gunzTarPerm extractEntry
-167 silly gunzTarPerm extractEntry
-168 silly gunzTarPerm extractEntry
-169 silly gunzTarPerm extractEntry
-170 silly gunzTarPerm extractEntry
-171 silly gunzTarPerm extractEntry
-172 silly gunzTarPerm extractEntry
-173 silly gunzTarPerm extractEntry
-174 silly gunzTarPerm extractEntry
-175 silly gunzTarPerm extractEntry
-176 silly gunzTarPerm extractEntry
-177 silly gunzTarPerm extractEntry
-178 silly gunzTarPerm extractEntry
-179 silly gunzTarPerm extractEntry
-180 verbose unlock done using /Users/chris.crawford/.npm/_locks/types-node-ddbda501fddcbac3.lock for /Users/chris.crawford/bench/node_modules/@types/node
-181 verbose stack Error: ENOTDIR: not a directory, open '/Users/chris.crawford/bench/node_modules/@types/node/package.json'
-182 verbose cwd /Users/chris.crawford/bench
-183 error Darwin 24.6.0
-184 error argv "/Users/chris.crawford/node_modules/node/bin/node" "/Users/chris.crawford/node_modules/.bin/npm" "install" "--save-dev" "@types/node"
-185 error node v23.11.1
-186 error npm  v2.15.12
-187 error path /Users/chris.crawford/bench/node_modules/@types/node/package.json
-188 error code ENOTDIR
-189 error errno -20
-190 error syscall open
-191 error ENOTDIR: not a directory, open '/Users/chris.crawford/bench/node_modules/@types/node/package.json'
-192 error If you need help, you may report this error at:
-192 error     <https://github.com/npm/npm/issues>
-193 verbose exit [ -20, true ]
-194 verbose unbuild node_modules/@types/node
-195 silly gentlyRm /Users/chris.crawford/bench/node_modules/@types/node is being purged from base /Users/chris.crawford/bench
-196 verbose gentlyRm don't care about contents; nuking /Users/chris.crawford/bench/node_modules/@types/node
-197 silly vacuum-fs purging /Users/chris.crawford/bench/node_modules/@types/node
-198 silly vacuum-fs removing /Users/chris.crawford/bench/node_modules/@types
-199 silly vacuum-fs quitting because other entries in /Users/chris.crawford/bench/node_modules
+164 verbose unlock done using /Users/chris.crawford/.npm/_locks/types-node-ddbda501fddcbac3.lock for /Users/chris.crawford/bench/node_modules/@types/node
+165 verbose stack Error: ENOTDIR: not a directory, open '/Users/chris.crawford/bench/node_modules/@types/node/package.json'
+166 verbose cwd /Users/chris.crawford/bench
+167 error Darwin 24.6.0
+168 error argv "/Users/chris.crawford/node_modules/node/bin/node" "/Users/chris.crawford/node_modules/.bin/npm" "install" "--save-dev" "@types/node"
+169 error node v23.11.1
+170 error npm  v2.15.12
+171 error path /Users/chris.crawford/bench/node_modules/@types/node/package.json
+172 error code ENOTDIR
+173 error errno -20
+174 error syscall open
+175 error ENOTDIR: not a directory, open '/Users/chris.crawford/bench/node_modules/@types/node/package.json'
+176 error If you need help, you may report this error at:
+176 error     <https://github.com/npm/npm/issues>
+177 verbose exit [ -20, true ]
+178 verbose unbuild node_modules/@types/node
+179 silly gentlyRm /Users/chris.crawford/bench/node_modules/@types/node is being purged from base /Users/chris.crawford/bench
+180 verbose gentlyRm don't care about contents; nuking /Users/chris.crawford/bench/node_modules/@types/node
+181 silly vacuum-fs purging /Users/chris.crawford/bench/node_modules/@types/node
+182 silly vacuum-fs removing /Users/chris.crawford/bench/node_modules/@types
+183 silly vacuum-fs quitting because other entries in /Users/chris.crawford/bench/node_modules
