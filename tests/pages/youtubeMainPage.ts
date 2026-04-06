@@ -16,33 +16,62 @@ export class YouTubeMainPage {
   readonly historyLink: Locator;
   readonly videoThumbnails: Locator;
   readonly filterChips: Locator;
+  readonly settingsLink: Locator;
 
   constructor(page: Page) {
     this.page = page;
-    this.logo = page.locator('#logo');
-    this.searchBox = page.locator('input#search');
-    this.searchButton = page.locator('#search-icon-legacy');
-    this.voiceSearchButton = page.locator('#voice-search-button');
+    this.logo = page.getByRole('link', { name: 'YouTube Home' }).first();
+    this.searchBox = page.getByPlaceholder('Search');
+    this.searchButton = page.locator('button#search-icon-legacy').first();
+    this.voiceSearchButton = page.locator('button#voice-search-button');
     this.createButton = page.locator('button[aria-label*="Create"]');
     this.notificationsButton = page.locator('button[aria-label*="Notifications"]');
-    this.userAvatar = page.locator('#avatar-btn');
-    this.homeLink = page.locator('a[title="Home"]');
-    this.shortsLink = page.locator('a[title="Shorts"]');
-    this.subscriptionsLink = page.locator('a[title="Subscriptions"]');
-    this.libraryLink = page.locator('a[title="Library"]');
-    this.historyLink = page.locator('a[title="History"]');
-    this.videoThumbnails = page.locator('ytd-video-renderer, ytd-rich-item-renderer');
-    this.filterChips = page.locator('#chips ytd-chip-cloud-chip-renderer');
+    this.userAvatar = page.locator('button#avatar-btn');
+    this.homeLink = page.getByRole('link', { name: 'Home' }).first();
+    this.shortsLink = page.getByRole('link', { name: 'Shorts' }).first();
+    this.subscriptionsLink = page.getByRole('link', { name: 'Subscriptions' }).first();
+    this.libraryLink = page.getByRole('link', { name: 'Library' }).first();
+    this.historyLink = page.getByRole('link', { name: 'History' }).first();
+    this.videoThumbnails = page.locator('ytd-rich-item-renderer, ytd-video-renderer');
+    this.filterChips = page.locator('yt-chip-cloud-chip-renderer');
   }
 
   async goto() {
     await this.page.goto('https://www.youtube.com');
+    await this.handleConsentDialog();
+  }
+
+  async handleConsentDialog() {
+    // Handle cookie consent dialog if it appears
+    try {
+      // Wait briefly for page to load
+      await this.page.waitForTimeout(1000);
+
+      // Find and click consent buttons within the dialog
+      const acceptButton = this.page.locator('button:has-text("Accept all")');
+      const rejectButton = this.page.locator('button:has-text("Reject all")');
+
+      const acceptCount = await acceptButton.count();
+      const rejectCount = await rejectButton.count();
+
+      if (acceptCount > 0) {
+        await acceptButton.first().click({ timeout: 2000 });
+        await this.page.waitForTimeout(500);
+      } else if (rejectCount > 0) {
+        await rejectButton.first().click({ timeout: 2000 });
+        await this.page.waitForTimeout(500);
+      }
+    } catch {
+      // Dialog might not appear or already handled
+    }
   }
 
   async search(query: string) {
+    await this.searchBox.waitFor({ state: 'visible' });
     await this.searchBox.click();
     await this.searchBox.fill(query);
-    await this.searchButton.click();
+    await this.searchBox.press('Enter');
+    await this.page.waitForURL(/search_query/);
   }
 
   async clickLogo() {
@@ -63,6 +92,10 @@ export class YouTubeMainPage {
 
   async navigateToLibrary() {
     await this.libraryLink.click();
+  }
+
+  async navigateToSettings() {
+    await this.settingsLink.click();
   }
 
   async navigateToHistory() {

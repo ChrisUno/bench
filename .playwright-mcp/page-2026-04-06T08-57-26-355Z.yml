@@ -1,0 +1,943 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]:
+          - generic [ref=e12]:
+            - img
+        - generic [ref=e13]:
+          - link "YouTube Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e19]:
+              - img
+          - generic [ref=e20]: GB
+        - button "Skip navigation" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Skip navigation
+      - generic [ref=e29]:
+        - search [ref=e30]:
+          - generic [ref=e31]:
+            - generic [ref=e32]:
+              - combobox "Search" [expanded] [ref=e34]: playwright testing
+              - button "Clear search query" [ref=e116] [cursor=pointer]:
+                - generic [ref=e119]:
+                  - img
+            - button "Search" [ref=e35] [cursor=pointer]:
+              - generic [ref=e38]:
+                - img
+        - generic [ref=e40]:
+          - button "Search with your voice" [ref=e42] [cursor=pointer]:
+            - generic [ref=e123]:
+              - img
+          - tooltip "tooltip"
+      - generic [ref=e51]:
+        - button "Settings" [ref=e56] [cursor=pointer]:
+          - generic [ref=e59]:
+            - img
+        - link "Sign in" [ref=e62] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253Dplaywright%252Btesting&hl=en&ec=65620
+          - generic [ref=e124]:
+            - img
+          - generic [ref=e67]: Sign in
+  - navigation [ref=e71]:
+    - generic [ref=e72]:
+      - link "Home" [ref=e74] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e125]:
+          - img
+        - generic [ref=e78]: Home
+      - link "Shorts" [ref=e80] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e83]:
+          - img
+        - generic [ref=e84]: Shorts
+      - link "Subscriptions" [ref=e86] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e89]:
+          - img
+        - generic [ref=e90]: Subscriptions
+      - link "You" [ref=e92] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e95]:
+          - img
+        - generic [ref=e96]: You
+  - generic [ref=e97]:
+    - text: •
+    - main [ref=e126]:
+      - generic [ref=e127]:
+        - generic [ref=e129]:
+          - tablist [ref=e134]:
+            - tab "All" [selected] [ref=e138] [cursor=pointer]:
+              - generic [ref=e140]: All
+            - tab "Shorts" [ref=e147] [cursor=pointer]:
+              - generic [ref=e149]: Shorts
+            - tab "Videos" [ref=e156] [cursor=pointer]:
+              - generic [ref=e158]: Videos
+            - tab "Unwatched" [ref=e165] [cursor=pointer]:
+              - generic [ref=e167]: Unwatched
+            - tab "Watched" [ref=e174] [cursor=pointer]:
+              - generic [ref=e176]: Watched
+            - tab "Recently uploaded" [ref=e183] [cursor=pointer]:
+              - generic [ref=e185]: Recently uploaded
+            - tab "Live" [ref=e192] [cursor=pointer]:
+              - generic [ref=e194]: Live
+            - tab "Playlists" [ref=e201] [cursor=pointer]:
+              - generic [ref=e203]: Playlists
+          - generic [ref=e208]:
+            - button "Search filters" [ref=e210] [cursor=pointer]:
+              - generic [ref=e211]: Filters
+              - generic [ref=e215]:
+                - img
+            - tooltip "tooltip"
+        - generic [ref=e222]:
+          - generic [ref=e229]:
+            - img [ref=e235]:
+              - generic [ref=e237]:
+                - img
+            - generic [ref=e239] [cursor=pointer]:
+              - generic [ref=e240]:
+                - link "Playwright Automation Testing from Scratch 0 to Hero 2026 - Playwright Automation Testing" [ref=e243]:
+                  - /url: https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwicmfjY7diTAxVtyXkEHVOSBFoYACICCAEQCBoCd2Y&co=1&ase=2&gclid=EAIaIQobChMInJn42O3YkwMVbcl5BB1TkgRaEAAYASAAEgIovPD_BwE&cce=2&category=acrcp_v1_32&sig=AOD64_1LQo36PM0tN1--WfEVbTNePi5GOQ&adurl=https://www.udemy.com/course/microsoft-playwright-web-automation-testing/%3Futm_campaign%3DSearch_Keyword_Alpha_Prof_la.ES_cc.ROW-Spanish%26utm_source%3Dgoogle%26utm_medium%3Dpaid-search%26portfolio%3DROW-Spanish%26utm_audience%3Dmx%26utm_tactic%3Dnb%26utm_term%3D_._ag_160294399850_._ad_762856700332_._kw_%26utm_content%3Ds%26funnel%3D%26test%3D%26gad_source%3D2%26gad_campaignid%3D21487757262%26gclid%3DEAIaIQobChMInJn42O3YkwMVbcl5BB1TkgRaEAAYASAAEgIovPD_BwE&ms=[CLICK_MS]&nx=[NX]&ny=[NY]&nb=0
+                - link "We will have two test applications, and slowly over the course will add more and more code uncovering new topics.Watch all lessons in the order they have been published. We begin from scratch, starting with setup and configuration and then a hands-on framework..." [ref=e246]:
+                  - /url: https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwicmfjY7diTAxVtyXkEHVOSBFoYACICCAEQCBoCd2Y&co=1&ase=2&gclid=EAIaIQobChMInJn42O3YkwMVbcl5BB1TkgRaEAAYASAAEgIovPD_BwE&cce=2&category=acrcp_v1_32&sig=AOD64_1LQo36PM0tN1--WfEVbTNePi5GOQ&adurl=https://www.udemy.com/course/microsoft-playwright-web-automation-testing/%3Futm_campaign%3DSearch_Keyword_Alpha_Prof_la.ES_cc.ROW-Spanish%26utm_source%3Dgoogle%26utm_medium%3Dpaid-search%26portfolio%3DROW-Spanish%26utm_audience%3Dmx%26utm_tactic%3Dnb%26utm_term%3D_._ag_160294399850_._ad_762856700332_._kw_%26utm_content%3Ds%26funnel%3D%26test%3D%26gad_source%3D2%26gad_campaignid%3D21487757262%26gclid%3DEAIaIQobChMInJn42O3YkwMVbcl5BB1TkgRaEAAYASAAEgIovPD_BwE&ms=[CLICK_MS]&nx=[NX]&ny=[NY]&nb=7
+                - generic [ref=e247]:
+                  - generic [ref=e249]:
+                    - generic [ref=e250]: Sponsored
+                    - text: ·
+                  - generic [ref=e252]: https://www.udemy.com/
+              - button "My Ad Center" [ref=e255]:
+                - generic [ref=e259]:
+                  - img
+          - generic [ref=e264]:
+            - generic [ref=e266] [cursor=pointer]:
+              - link [ref=e267]:
+                - /url: /watch?v=4_m3HsaNwOE&list=PLhW3qG5bs-L9sJKoT1LC5grGT77sfW0Z8
+                - generic [ref=e277]:
+                  - generic [ref=e280]:
+                    - img
+                  - generic [ref=e281]: 16 lessons
+              - generic [ref=e284]:
+                - heading "Playwright Beginner Tutorials" [level=3] [ref=e285]:
+                  - link "Playwright Beginner Tutorials" [ref=e286]:
+                    - /url: /watch?v=4_m3HsaNwOE&list=PLhW3qG5bs-L9sJKoT1LC5grGT77sfW0Z8
+                - generic [ref=e288]:
+                  - generic [ref=e289]:
+                    - link "Automation Step by Step" [ref=e292]:
+                      - /url: /@RaghavPal
+                      - text: Automation Step by Step
+                      - img [ref=e295]:
+                        - generic [ref=e297]:
+                          - img
+                    - generic [ref=e298]: •
+                    - link "Course" [ref=e301]:
+                      - /url: /@RaghavPal
+                  - link "Playwright Beginner Tutorial 1 | What is Playwright · 13:05" [ref=e305]:
+                    - /url: /watch?v=4_m3HsaNwOE&list=PLhW3qG5bs-L9sJKoT1LC5grGT77sfW0Z8
+                  - link "Playwright Beginner Tutorial 2 | How to install · 25:46" [ref=e308]:
+                    - /url: /watch?v=IB2P1FBXjcQ&list=PLhW3qG5bs-L9sJKoT1LC5grGT77sfW0Z8
+                  - link "View full course" [ref=e313]:
+                    - /url: /playlist?list=PLhW3qG5bs-L9sJKoT1LC5grGT77sfW0Z8
+            - generic [ref=e315] [cursor=pointer]:
+              - link [ref=e316]:
+                - /url: /watch?v=4-LwodVujTg&list=PLQ6Buerc008ed-F9OksF7ek37wR3y916p
+                - generic [ref=e326]:
+                  - generic [ref=e329]:
+                    - img
+                  - generic [ref=e330]: 7 videos
+              - generic [ref=e333]:
+                - 'heading "Get started with end-to-end testing: Playwright" [level=3] [ref=e334]':
+                  - 'link "Get started with end-to-end testing: Playwright" [ref=e335]':
+                    - /url: /watch?v=4-LwodVujTg&list=PLQ6Buerc008ed-F9OksF7ek37wR3y916p
+                - generic [ref=e337]:
+                  - generic [ref=e338]:
+                    - link "Playwright" [ref=e341]:
+                      - /url: /@Playwrightdev
+                    - generic [ref=e342]: •
+                    - link "Playlist" [ref=e345]:
+                      - /url: /@Playwrightdev
+                  - 'link "Get started with end-to-end testing: Playwright | Episode 1 - Introduction · 0:53" [ref=e349]':
+                    - /url: /watch?v=4-LwodVujTg&list=PLQ6Buerc008ed-F9OksF7ek37wR3y916p
+                  - 'link "Get started with end-to-end testing: Playwright | Episode 2 - Getting Started · 5:51" [ref=e352]':
+                    - /url: /watch?v=JdMkZUePkSE&list=PLQ6Buerc008ed-F9OksF7ek37wR3y916p
+                  - link "View full playlist" [ref=e357]:
+                    - /url: /playlist?list=PLQ6Buerc008ed-F9OksF7ek37wR3y916p
+          - generic [ref=e364]:
+            - generic [ref=e367] [cursor=pointer]:
+              - generic [ref=e369]: Autopilot™ for Testers
+              - img [ref=e371]:
+                - generic [ref=e373]:
+                  - img
+            - generic [ref=e374]:
+              - generic [ref=e375] [cursor=pointer]:
+                - generic [ref=e376]:
+                  - link "Agentic AI Testing - Get the guide to help you modernize and upskill your testing practice. Proactively address issues for seamless business operations." [ref=e379]:
+                    - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwicmfjY7diTAxVtyXkEHVOSBFoYACICCAEQAhoCd2Y&co=1&ase=2&gclid=EAIaIQobChMInJn42O3YkwMVbcl5BB1TkgRaEAEYASAAEgKmgvD_BwE&num=2&cce=2&category=acrcp_v1_37&sig=AOD64_2FA5QlBQUDJgs2-eiucXPHEa2fhg&adurl=https://ad.doubleclick.net/searchads/link/click%3Flid%3D58700008876448936%26ds_a_cid%3D269211962%26ds_a_caid%3D22426763426%26ds_a_agid%3D%26ds_a_fiid%3D%26ds_a_lid%3D%26ds_a_extid%3D%26%26ds_e_adid%3D%26ds_e_matchtype%3D%26ds_e_device%3Dc%26ds_e_network%3Dx%26%26ds_url_v%3D2%26ds_dest_url%3Dhttps://www.uipath.com/resources/automation-whitepapers/testing-in-the-age-of-generative-ai%3Futm_source%3Dgoogle%26utm_medium%3Dpaid_search%26utm_team%3Dpdi%26utm_team_geo%3Dglobal%26utm_campaign%3DEMEA_Tier-1_ENG_PMAX_T8_Agentic-Testing%26utm_term%3D--c-x%26utm_content%3D%26gclsrc%3Daw.ds%26gad_source%3D2%26gad_campaignid%3D23645551403&ms=[CLICK_MS]&nx=[NX]&ny=[NY]&nb=0
+                  - generic [ref=e380]:
+                    - generic [ref=e382]:
+                      - generic [ref=e383]: Sponsored
+                      - text: ·
+                    - generic [ref=e385]: https://www.uipath.com/
+                - button "My Ad Center" [ref=e388]:
+                  - generic [ref=e392]:
+                    - img
+              - generic [ref=e396]:
+                - link "Start with Agentic AI" [ref=e397]:
+                  - generic [ref=e398]: Start with Agentic AI
+                - link "Agentic Orchestration" [ref=e399]:
+                  - generic [ref=e400]: Agentic Orchestration
+                - link "Agentic AI Webinar" [ref=e401]:
+                  - generic [ref=e402]: Agentic AI Webinar
+                - link "AI & Automation Trends" [ref=e403]:
+                  - generic [ref=e404]: AI & Automation Trends
+                - link "Subscribe to the Blog" [ref=e405]:
+                  - generic [ref=e406]: Subscribe to the Blog
+          - generic [ref=e408]:
+            - generic [ref=e410]:
+              - link [ref=e412] [cursor=pointer]:
+                - /url: /watch?v=jydYq7oAtD8&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n0gcJCdkKAYcqIYzv
+                - img [ref=e414]
+                - img [ref=e417]:
+                  - generic [ref=e418]: 1:03:31
+                - generic:
+                  - generic: Now playing
+                  - generic:
+                    - img
+              - generic [ref=e419] [cursor=pointer]:
+                - generic [ref=e420]:
+                  - generic [ref=e421]:
+                    - heading "Software Testing Course – Playwright, E2E, and AI Agents 1 hour, 3 minutes" [level=3] [ref=e422]:
+                      - link "Software Testing Course – Playwright, E2E, and AI Agents 1 hour, 3 minutes" [ref=e423]:
+                        - /url: /watch?v=jydYq7oAtD8&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n0gcJCdkKAYcqIYzv
+                        - text: Software Testing Course – Playwright, E2E, and AI Agents
+                    - button "Action menu" [ref=e427]:
+                      - generic [ref=e430]:
+                        - img
+                  - generic [ref=e433]:
+                    - generic [ref=e434]: 43K views
+                    - generic [ref=e435]: •2 weeks ago
+                - generic [ref=e436]:
+                  - link "Collaboration channels" [ref=e438]
+                  - generic [ref=e458]:
+                    - text: freeCodeCamp.org
+                    - img [ref=e461]:
+                      - generic [ref=e463]:
+                        - img
+                    - text: and Beau Carnes
+                    - img [ref=e466]:
+                      - generic [ref=e468]:
+                        - img
+                - generic [ref=e469]:
+                  - generic [ref=e470]: Learn the essentials of software testing, from fundamental concepts like the testing pyramid to hands-on automation using ...
+                  - tooltip "tooltip"
+                - img "4K" [ref=e473]:
+                  - generic [ref=e474]: 4K
+                - generic [ref=e477]:
+                  - generic [ref=e478]:
+                    - generic [ref=e482]: 27 chapters
+                    - button [ref=e483]
+                  - button "More" [ref=e488]:
+                    - generic [ref=e492]:
+                      - img
+            - generic [ref=e496]:
+              - generic [ref=e499]:
+                - img [ref=e501]:
+                  - generic [ref=e503]:
+                    - img
+                - heading "Shorts" [level=2] [ref=e506]
+              - generic [ref=e508]:
+                - generic [ref=e511]:
+                  - link [ref=e512] [cursor=pointer]:
+                    - /url: /shorts/48D90Q68IIE
+                  - generic [ref=e516] [cursor=pointer]:
+                    - 'link "Selenium vs Playwright: Ultimate Speed Test! 🚀 Which Automation Tool Wins?" [ref=e517]':
+                      - /url: /shorts/48D90Q68IIE
+                    - generic [ref=e518]: 14K views
+                  - button "More actions" [ref=e520] [cursor=pointer]:
+                    - generic [ref=e524]:
+                      - img
+                - generic [ref=e530]:
+                  - link [ref=e531] [cursor=pointer]:
+                    - /url: /shorts/eBT4hQscYog
+                  - generic [ref=e535] [cursor=pointer]:
+                    - link "10X Faster Testing?! Playwright vs Selenium" [ref=e536]:
+                      - /url: /shorts/eBT4hQscYog
+                    - generic [ref=e537]: 99K views
+                  - button "More actions" [ref=e539] [cursor=pointer]:
+                    - generic [ref=e543]:
+                      - img
+                - generic [ref=e549]:
+                  - link [ref=e550] [cursor=pointer]:
+                    - /url: /shorts/FdD_z-Bfbh8
+                  - generic [ref=e554] [cursor=pointer]:
+                    - link "Turn Your Browser Actions into End-to-End Tests with Playwright CodeGen" [ref=e555]:
+                      - /url: /shorts/FdD_z-Bfbh8
+                    - generic [ref=e556]: 16K views
+                  - button "More actions" [ref=e558] [cursor=pointer]:
+                    - generic [ref=e562]:
+                      - img
+                - generic [ref=e568]:
+                  - link [ref=e569] [cursor=pointer]:
+                    - /url: /shorts/P9RcYKKee-A
+                  - generic [ref=e573] [cursor=pointer]:
+                    - link "Your Tests Aren't Flaky Because Playwright Is Too Fast!" [ref=e574]:
+                      - /url: /shorts/P9RcYKKee-A
+                    - generic [ref=e575]: 14K views
+                  - button "More actions" [ref=e577] [cursor=pointer]:
+                    - generic [ref=e581]:
+                      - img
+                - generic [ref=e587]:
+                  - link [ref=e588] [cursor=pointer]:
+                    - /url: /shorts/apEw6yLLgwQ
+                  - generic [ref=e592] [cursor=pointer]:
+                    - link "Playwright MCP EXPLAINED!" [ref=e593]:
+                      - /url: /shorts/apEw6yLLgwQ
+                    - generic [ref=e594]: 22K views
+                  - button "More actions" [ref=e596] [cursor=pointer]:
+                    - generic [ref=e600]:
+                      - img
+              - button "Show more" [ref=e607] [cursor=pointer]:
+                - generic [ref=e608]: Show more
+                - generic [ref=e612]:
+                  - img
+          - generic [ref=e622]:
+            - generic [ref=e625] [cursor=pointer]:
+              - generic [ref=e627]: Playwright Test
+              - img [ref=e629]:
+                - generic [ref=e631]:
+                  - img
+            - generic [ref=e632]:
+              - generic [ref=e633] [cursor=pointer]:
+                - generic [ref=e634]:
+                  - link "Playwright Performance Testing - Run your tests across 100+ regions. See all the results in one place for collaboration. Testable’s Playwright Cloud provides an array..." [ref=e637]:
+                    - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwicmfjY7diTAxVtyXkEHVOSBFoYACICCAEQChoCd2Y&co=1&ase=2&gclid=EAIaIQobChMInJn42O3YkwMVbcl5BB1TkgRaEAEYAiAAEgK3a_D_BwE&num=3&cce=2&category=acrcp_v1_32&sig=AOD64_2855vbBGj0EHphkfLqb7FWVnqVDQ&adurl=https://testable.io/playwright%3Fgad_source%3D2%26gad_campaignid%3D21231542605&ms=[CLICK_MS]&nx=[NX]&ny=[NY]&nb=0
+                  - generic [ref=e638]:
+                    - generic [ref=e640]:
+                      - generic [ref=e641]: Sponsored
+                      - text: ·
+                    - generic [ref=e643]: https://www.testable.io/playwright
+                - button "My Ad Center" [ref=e646]:
+                  - generic [ref=e650]:
+                    - img
+              - generic [ref=e654]:
+                - link "View Pricing" [ref=e655]:
+                  - generic [ref=e656]: View Pricing
+                - link "Performance Testing" [ref=e657]:
+                  - generic [ref=e658]: Performance Testing
+                - link "Platform" [ref=e659]:
+                  - generic [ref=e660]: Platform
+                - link "Enterprise Solutions" [ref=e661]:
+                  - generic [ref=e662]: Enterprise Solutions
+          - generic [ref=e664]:
+            - generic [ref=e666]:
+              - link [ref=e668] [cursor=pointer]:
+                - /url: /watch?v=wGr5rz8WGCE&t=40s&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e670] [cursor=pointer]:
+                - generic [ref=e671]:
+                  - generic [ref=e672]:
+                    - heading "What is Playwright? (🎭 Playwright introduction tutorial, features & demo) 12 minutes, 18 seconds" [level=3] [ref=e673]:
+                      - link "What is Playwright? (🎭 Playwright introduction tutorial, features & demo) 12 minutes, 18 seconds" [ref=e674]:
+                        - /url: /watch?v=wGr5rz8WGCE&t=40s&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: What is Playwright? (🎭 Playwright introduction tutorial, features & demo)
+                    - button "Action menu" [ref=e678]:
+                      - generic [ref=e681]:
+                        - img
+                  - generic [ref=e684]:
+                    - generic [ref=e685]: 190K views
+                    - generic [ref=e686]: •4 years ago
+                - generic [ref=e687]:
+                  - link "Go to channel Testopic" [ref=e688]:
+                    - /url: /@Testopic
+                  - link "Testopic" [ref=e693]:
+                    - /url: /@Testopic
+                - generic [ref=e694]:
+                  - generic [ref=e695]: "In this episode, we take a look at a relatively new automation tool called Playwright: what it is, how to install it, how to generate ..."
+                  - tooltip "tooltip"
+                - img "Closed captions" [ref=e698]:
+                  - generic [ref=e699]: CC
+                - generic [ref=e702]:
+                  - generic [ref=e703]:
+                    - generic [ref=e707]: Matching chapter
+                    - button "0:40 About Playwright" [ref=e708]
+                  - button "More" [ref=e713]:
+                    - generic [ref=e717]:
+                      - img
+            - generic [ref=e722]:
+              - link [ref=e724] [cursor=pointer]:
+                - /url: /watch?v=3NW0Mz943_E&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e726] [cursor=pointer]:
+                - generic [ref=e727]:
+                  - generic [ref=e728]:
+                    - heading "React Testing with Playwright (Complete Tutorial) 32 minutes" [level=3] [ref=e729]:
+                      - link "React Testing with Playwright (Complete Tutorial) 32 minutes" [ref=e730]:
+                        - /url: /watch?v=3NW0Mz943_E&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: React Testing with Playwright (Complete Tutorial)
+                    - button "Action menu" [ref=e734]:
+                      - generic [ref=e737]:
+                        - img
+                  - generic [ref=e740]:
+                    - generic [ref=e741]: 64K views
+                    - generic [ref=e742]: •1 year ago
+                - generic [ref=e743]:
+                  - link "Go to channel Cosden Solutions" [ref=e744]:
+                    - /url: /@cosdensolutions
+                  - link "Cosden Solutions" [ref=e749]:
+                    - /url: /@cosdensolutions
+                - generic [ref=e750]:
+                  - text: Project React → https://cosden.solutions/project-react Import React (Newsletter) → https://cosden.solutions/newsletter?s=ytd ...
+                  - tooltip "tooltip"
+                - img "Closed captions" [ref=e753]:
+                  - generic [ref=e754]: CC
+            - generic [ref=e756]:
+              - link [ref=e758] [cursor=pointer]:
+                - /url: /watch?v=1yaqKDHhktI&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e760] [cursor=pointer]:
+                - generic [ref=e761]:
+                  - generic [ref=e762]:
+                    - heading "Test automation with Playwright 15 minutes" [level=3] [ref=e763]:
+                      - link "Test automation with Playwright 15 minutes" [ref=e764]:
+                        - /url: /watch?v=1yaqKDHhktI&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: Test automation with Playwright
+                    - button "Action menu" [ref=e768]:
+                      - generic [ref=e771]:
+                        - img
+                  - generic [ref=e774]:
+                    - generic [ref=e775]: 71K views
+                    - generic [ref=e776]: •2 years ago
+                - generic [ref=e777]:
+                  - link "Go to channel Microsoft Developer" [ref=e778]:
+                    - /url: /@MicrosoftDeveloper
+                  - generic [ref=e779]:
+                    - link "Microsoft Developer" [ref=e783]:
+                      - /url: /@MicrosoftDeveloper
+                    - img "Verified" [ref=e786]:
+                      - generic [ref=e789]:
+                        - img
+                - generic [ref=e790]:
+                  - generic [ref=e791]: You know you need more end-to-end testing, but at what cost? In this demo session we show how you can save developers time, ...
+                  - tooltip "tooltip"
+            - generic [ref=e792]:
+              - generic [ref=e795]:
+                - img [ref=e797]:
+                  - generic [ref=e799]:
+                    - img
+                - heading "Shorts" [level=2] [ref=e802]
+              - generic [ref=e804]:
+                - generic [ref=e807]:
+                  - link [ref=e808] [cursor=pointer]:
+                    - /url: /shorts/tWAUq9AxipY
+                  - generic [ref=e812] [cursor=pointer]:
+                    - 'link "#playwright #automationtesting #automation #testing #test" [ref=e813]':
+                      - /url: /shorts/tWAUq9AxipY
+                    - generic [ref=e814]: 48K views
+                  - button "More actions" [ref=e816] [cursor=pointer]:
+                    - generic [ref=e820]:
+                      - img
+                - generic [ref=e826]:
+                  - link [ref=e827] [cursor=pointer]:
+                    - /url: /shorts/Whc1FJEPofY
+                  - generic [ref=e831] [cursor=pointer]:
+                    - link "How I create E2E Tests with Playwright" [ref=e832]:
+                      - /url: /shorts/Whc1FJEPofY
+                    - generic [ref=e833]: 1.3K views
+                  - button "More actions" [ref=e835] [cursor=pointer]:
+                    - generic [ref=e839]:
+                      - img
+                - generic [ref=e845]:
+                  - link [ref=e846] [cursor=pointer]:
+                    - /url: /shorts/eZuZys-66N4
+                  - generic [ref=e850] [cursor=pointer]:
+                    - link "How to Launch Chrome using java + Playwright" [ref=e851]:
+                      - /url: /shorts/eZuZys-66N4
+                    - generic [ref=e852]: 82K views
+                  - button "More actions" [ref=e854] [cursor=pointer]:
+                    - generic [ref=e858]:
+                      - img
+                - generic [ref=e864]:
+                  - link [ref=e865] [cursor=pointer]:
+                    - /url: /shorts/EEOtf8L2J38
+                  - generic [ref=e869] [cursor=pointer]:
+                    - link "What is Playwright? (Explained in 50 Seconds!) | QAConnect" [ref=e870]:
+                      - /url: /shorts/EEOtf8L2J38
+                    - generic [ref=e871]: 5.6K views
+                  - button "More actions" [ref=e873] [cursor=pointer]:
+                    - generic [ref=e877]:
+                      - img
+                - generic [ref=e883]:
+                  - link [ref=e884] [cursor=pointer]:
+                    - /url: /shorts/gZBOlQ3J0o4
+                  - generic [ref=e888] [cursor=pointer]:
+                    - 'link "#9 What is Page in Playwright? |Playwright Automation Tutorial #playwright #testing #e2e" [ref=e889]':
+                      - /url: /shorts/gZBOlQ3J0o4
+                    - generic [ref=e890]: 3.9K views
+                  - button "More actions" [ref=e892] [cursor=pointer]:
+                    - generic [ref=e896]:
+                      - img
+              - button "Show more" [ref=e903] [cursor=pointer]:
+                - generic [ref=e904]: Show more
+                - generic [ref=e908]:
+                  - img
+            - generic [ref=e913]:
+              - link [ref=e915] [cursor=pointer]:
+                - /url: /watch?v=IixdI2bTR1g&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n0gcJCdkKAYcqIYzv
+              - generic [ref=e917] [cursor=pointer]:
+                - generic [ref=e918]:
+                  - generic [ref=e919]:
+                    - heading "Let AI Explore Your Site & Write Tests with Playwright MCP! 4 minutes, 50 seconds" [level=3] [ref=e920]:
+                      - link "Let AI Explore Your Site & Write Tests with Playwright MCP! 4 minutes, 50 seconds" [ref=e921]:
+                        - /url: /watch?v=IixdI2bTR1g&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n0gcJCdkKAYcqIYzv
+                        - text: Let AI Explore Your Site & Write Tests with Playwright MCP!
+                    - button "Action menu" [ref=e925]:
+                      - generic [ref=e928]:
+                        - img
+                  - generic [ref=e931]:
+                    - generic [ref=e932]: 146K views
+                    - generic [ref=e933]: •9 months ago
+                - generic [ref=e934]:
+                  - link "Go to channel Playwright" [ref=e935]:
+                    - /url: /@Playwrightdev
+                  - link "Playwright" [ref=e940]:
+                    - /url: /@Playwrightdev
+                - generic [ref=e941]:
+                  - generic [ref=e942]: What if your tests could write themselves by actually using your app like a real user? In this video, we demo the Playwright MCP ...
+                  - tooltip "tooltip"
+                - generic [ref=e945]:
+                  - generic [ref=e946]:
+                    - generic [ref=e947]:
+                      - generic [ref=e950]:
+                        - img
+                      - generic [ref=e951]: Summary
+                    - button "Let AI explore your website and generate end-to-end tests using Playwright's MCP. The process demonstrates autonomous website navigation and test creation, even uncovering unexpected edge cases. Observe how the system identifies key functionalities and automatically scripts tests." [ref=e952]
+                    - text: ·
+                  - button "More" [ref=e957]:
+                    - generic [ref=e961]:
+                      - img
+          - generic [ref=e971]:
+            - img [ref=e977]:
+              - generic [ref=e979]:
+                - img
+            - generic [ref=e981] [cursor=pointer]:
+              - generic [ref=e982]:
+                - link "Professional GUI Testing - Free Trial of GUI Testing Tool - GUI Automated Testing Tool" [ref=e985]:
+                  - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwicmfjY7diTAxVtyXkEHVOSBFoYACICCAEQABoCd2Y&co=1&ase=2&gclid=EAIaIQobChMInJn42O3YkwMVbcl5BB1TkgRaEAEYAyAAEgLSofD_BwE&num=4&cce=2&category=acrcp_v1_32&sig=AOD64_0LaPnP8fP8B_OPpISZBm3muhkIHg&adurl=https://www.qftest.com/en/product/qf-test/web-testing.html%3Fpk_campaign%3Dew%26pk_source%3DgoogleAds%26pk_kwd%3Dcross%2520browser%2520testing%2520tool%26gad_source%3D2%26gad_campaignid%3D60350413&ms=[CLICK_MS]&nx=[NX]&ny=[NY]&nb=0
+                - link "Java, Web & Windows GUI-Testing. Specialized tool QF-Test cross-browser & cross-platform. Better Software quality due to Testing..." [ref=e988]:
+                  - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwicmfjY7diTAxVtyXkEHVOSBFoYACICCAEQABoCd2Y&co=1&ase=2&gclid=EAIaIQobChMInJn42O3YkwMVbcl5BB1TkgRaEAEYAyAAEgLSofD_BwE&num=4&cce=2&category=acrcp_v1_32&sig=AOD64_0LaPnP8fP8B_OPpISZBm3muhkIHg&adurl=https://www.qftest.com/en/product/qf-test/web-testing.html%3Fpk_campaign%3Dew%26pk_source%3DgoogleAds%26pk_kwd%3Dcross%2520browser%2520testing%2520tool%26gad_source%3D2%26gad_campaignid%3D60350413&ms=[CLICK_MS]&nx=[NX]&ny=[NY]&nb=7
+                - generic [ref=e989]:
+                  - generic [ref=e991]:
+                    - generic [ref=e992]: Sponsored
+                    - text: ·
+                  - generic [ref=e994]: https://www.qftest.com/qf-test/cross-browser
+              - button "My Ad Center" [ref=e997]:
+                - generic [ref=e1001]:
+                  - img
+          - generic [ref=e1006]:
+            - generic [ref=e1008]:
+              - link [ref=e1010] [cursor=pointer]:
+                - /url: /watch?v=wawbt1cATsk&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1012] [cursor=pointer]:
+                - generic [ref=e1013]:
+                  - generic [ref=e1014]:
+                    - 'heading "Playwright with TypeScript : Learn Playwright Automation Tutorial from Scratch [6 Hours] 5 hours, 41 minutes" [level=3] [ref=e1015]':
+                      - 'link "Playwright with TypeScript : Learn Playwright Automation Tutorial from Scratch [6 Hours] 5 hours, 41 minutes" [ref=e1016]':
+                        - /url: /watch?v=wawbt1cATsk&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: "Playwright with TypeScript : Learn Playwright Automation Tutorial from Scratch [6 Hours]"
+                    - button "Action menu" [ref=e1020]:
+                      - generic [ref=e1023]:
+                        - img
+                  - generic [ref=e1026]:
+                    - generic [ref=e1027]: 302K views
+                    - generic [ref=e1028]: •3 years ago
+                - generic [ref=e1029]:
+                  - link "Go to channel TestMu AI" [ref=e1030]:
+                    - /url: /@TestMuAI
+                  - link "TestMu AI" [ref=e1035]:
+                    - /url: /@TestMuAI
+                - generic [ref=e1036]:
+                  - generic [ref=e1037]: How to install Playwright? How to use functions and selectors in Playwright? What are some specific Playwright testing ...
+                  - tooltip "tooltip"
+                - generic [ref=e1038]:
+                  - link "1 hour, 1 minute, 51 seconds Uh <b>playwright test</b> okay so that&#39;s it very simple thing now here we are going to say like a weight then followed by page dot go to&nbsp;..." [ref=e1039]:
+                    - /url: /watch?v=wawbt1cATsk&t=3711s
+                    - text: 1:01:51
+                    - generic [ref=e1040]: Uh playwright test okay so that's it very simple thing now here we are going to say like a weight then followed by page dot go to ...
+                  - tooltip "tooltip"
+            - generic [ref=e1042] [cursor=pointer]:
+              - link [ref=e1043]:
+                - /url: /watch?v=yOuElUSfAs8&list=PLUDwpEzHYYLsw33jpra65LIvX1nKWpp7-
+                - generic [ref=e1053]:
+                  - generic [ref=e1056]:
+                    - img
+                  - generic [ref=e1057]: 39 lessons
+              - generic [ref=e1060]:
+                - heading "Playwright with Javascript tutorials" [level=3] [ref=e1061]:
+                  - link "Playwright with Javascript tutorials" [ref=e1062]:
+                    - /url: /watch?v=yOuElUSfAs8&list=PLUDwpEzHYYLsw33jpra65LIvX1nKWpp7-
+                - generic [ref=e1064]:
+                  - generic [ref=e1065]:
+                    - link "SDET- QA" [ref=e1068]:
+                      - /url: /@sdetpavan
+                      - text: SDET- QA
+                      - img [ref=e1071]:
+                        - generic [ref=e1073]:
+                          - img
+                    - generic [ref=e1074]: •
+                    - link "Course" [ref=e1077]:
+                      - /url: /@sdetpavan
+                  - link "Playwright with Javascript | Introduction | Playwright Vs Selenium Vs Cypress | Part 1 · 24:31" [ref=e1081]:
+                    - /url: /watch?v=yOuElUSfAs8&list=PLUDwpEzHYYLsw33jpra65LIvX1nKWpp7-
+                  - link "Playwright with Javascript | Installation | Part 2 · 28:05" [ref=e1084]:
+                    - /url: /watch?v=ldEqdMGyh9Y&list=PLUDwpEzHYYLsw33jpra65LIvX1nKWpp7-
+                  - link "View full course" [ref=e1089]:
+                    - /url: /playlist?list=PLUDwpEzHYYLsw33jpra65LIvX1nKWpp7-
+            - generic [ref=e1091]:
+              - link [ref=e1093] [cursor=pointer]:
+                - /url: /watch?v=ybYK9jM0lco&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1095] [cursor=pointer]:
+                - generic [ref=e1096]:
+                  - generic [ref=e1097]:
+                    - heading "Advanced Playwright Techniques for Flawless Testing - Debbie O'Brien - 50 minutes" [level=3] [ref=e1098]:
+                      - link "Advanced Playwright Techniques for Flawless Testing - Debbie O'Brien - 50 minutes" [ref=e1099]:
+                        - /url: /watch?v=ybYK9jM0lco&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: Advanced Playwright Techniques for Flawless Testing - Debbie O'Brien -
+                    - button "Action menu" [ref=e1103]:
+                      - generic [ref=e1106]:
+                        - img
+                  - generic [ref=e1109]:
+                    - generic [ref=e1110]: 13K views
+                    - generic [ref=e1111]: •1 year ago
+                - generic [ref=e1112]:
+                  - link "Go to channel NDC Conferences" [ref=e1113]:
+                    - /url: /@NDC
+                  - link "NDC Conferences" [ref=e1118]:
+                    - /url: /@NDC
+                - generic [ref=e1119]:
+                  - text: "This talk was recorded at Copenhagen Developers Festival in Copenhagen, Denmark. #cphdevfest #ndcconferences #developer ..."
+                  - tooltip "tooltip"
+            - generic [ref=e1121]:
+              - link [ref=e1123] [cursor=pointer]:
+                - /url: /watch?v=emUaq9FPIcc&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1125] [cursor=pointer]:
+                - generic [ref=e1126]:
+                  - generic [ref=e1127]:
+                    - heading "Modern E2E Testing with Playwright and AI 54 minutes" [level=3] [ref=e1128]:
+                      - link "Modern E2E Testing with Playwright and AI 54 minutes" [ref=e1129]:
+                        - /url: /watch?v=emUaq9FPIcc&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: Modern E2E Testing with Playwright and AI
+                    - button "Action menu" [ref=e1133]:
+                      - generic [ref=e1136]:
+                        - img
+                  - generic [ref=e1139]:
+                    - generic [ref=e1140]: 29K views
+                    - generic [ref=e1141]: •6 months ago
+                - generic [ref=e1142]:
+                  - link "Go to channel Checkly" [ref=e1143]:
+                    - /url: /@ChecklyHQ
+                  - link "Checkly" [ref=e1148]:
+                    - /url: /@ChecklyHQ
+                - generic [ref=e1149]:
+                  - generic [ref=e1150]: Pair Playwright with LLMs to plan, generate, refactor, and monitor end-to-end tests, without shipping hallucinations. This webinar ...
+                  - tooltip "tooltip"
+                - generic [ref=e1153]:
+                  - generic [ref=e1154]:
+                    - generic [ref=e1158]: 11 chapters
+                    - 'button "Intro, agenda, housekeeping | AI landscape & what it means for testers | Reusing Playwright for synthetic monitoring (Checkly) | Demo app & setup (Next.js store, existing tests) | Grounding LLMs: fresh docs + context files (setup.md, testplan.md) | Playwright MCP: scan app → generate test plan → create test | Debug & auto-repair loop (strict mode, steps, reports) | Refactor to Page Object Models (+ quick best-practice pass) | API test for /api/products | Run in Checkly Cloud & deploy as monitoring | Key takeaways & Q&A" [ref=e1159]'
+                  - button "More" [ref=e1164]:
+                    - generic [ref=e1168]:
+                      - img
+            - generic [ref=e1173]:
+              - link [ref=e1175] [cursor=pointer]:
+                - /url: /watch?v=WvsLGZnHmzw&t=25s&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1177] [cursor=pointer]:
+                - generic [ref=e1178]:
+                  - generic [ref=e1179]:
+                    - heading "Get Started with Playwright and VS Code (2025 edition) 19 minutes" [level=3] [ref=e1180]:
+                      - link "Get Started with Playwright and VS Code (2025 edition) 19 minutes" [ref=e1181]:
+                        - /url: /watch?v=WvsLGZnHmzw&t=25s&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: Get Started with Playwright and VS Code (2025 edition)
+                    - button "Action menu" [ref=e1185]:
+                      - generic [ref=e1188]:
+                        - img
+                  - generic [ref=e1191]:
+                    - generic [ref=e1192]: 68K views
+                    - generic [ref=e1193]: •8 months ago
+                - generic [ref=e1194]:
+                  - link "Go to channel Playwright" [ref=e1195]:
+                    - /url: /@Playwrightdev
+                  - link "Playwright" [ref=e1200]:
+                    - /url: /@Playwrightdev
+                - generic [ref=e1201]:
+                  - generic [ref=e1202]: Let's get started with Playwright using the VS Code Extension. In this video we will walk though how to install the extension, then ...
+                  - tooltip "tooltip"
+                - generic [ref=e1205]:
+                  - generic [ref=e1206]:
+                    - generic [ref=e1210]: Matching chapter
+                    - button "0:25 Installing Playwright" [ref=e1211]
+                  - button "More" [ref=e1216]:
+                    - generic [ref=e1220]:
+                      - img
+            - generic [ref=e1232] [cursor=pointer]:
+              - link [ref=e1233]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cr0LddnXTaZG7D-vKjLsP2MiF2QyW8f3phQGkic3b-hVkEAIgAGC7nseD2AqCARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABuOjH9QKpAmzJ7BqrLLY-qAMEyAMKqgTIAk_QccwB5nJDCTfupOchrmStZIGxH7zaDikdxTCm077XWV1kUr-4BD2en3sCu0r6ZJiS_EGutsz6BuaqQo46WG6w76VgxULvROlnsYXAJFZLZ6w8Cj3ZW5XhPxSJCD3eKG6evIYb9nH6fKVc3MZDc6I57Qxkd-eMw5KqGsFAEAENsQSMAlhiEKtMpl8WFkXt5h126rMG6yYOpb7uaXTe96kVMOT7YcZhuY-qCwKsvvBdfD6MLdCfgd2z2RbfHyUSdcXzUnSR0ps87g0y9PQfuoATbHSqtF2bXrrmcx84Tdn8VE5dSCVFRvRmfc1XQxIQMR0XPgJW9OEBFv-tzdoWMwawuZ8HV2WgWVT9aYz7NU1e8sTxslOUljAEfkSdvSSeon900Bi7VjCe1Cd7WEA-xUHjMM_qJO50WYXfc4ra2RM4rseufRumlyyIBY2Y84tYkgUICBN4qfvVigGgBqEBgAewl7iKAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH5ryxAqgHyrqxAqgH_bKxAqgH97ixAqgH-LixAqgHyM-xAqgHyc-xAqgHreCxAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLSXRSZ3NrUmRRLUmoCAHSCDcIgMGAEBABGF4yCKKCgICAgKAIOhKAwoCAgJCABoDAgICAgICAAipI2aDSNVAUWPi7ztjt2JMDmgklaHR0cDovL2pvaG5sZXdpcy5jb20vYmVhdXR5L2M1MDAwMDI5NrEJT9BfIcyWb6HICRfICY8ByAnCAboLPQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIC2AIBqAEB2AEDgAIBiAIFugMFdmlicnXQCxLgCwHSDAIQAdoMJQoKEPCiz7Ckx7WKEhICAQMaDRiNmPOLWCC40-Gx7AVAAUoCEB-aDQESqg0CR0LIDQHSDcMHaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL04zOTg2MDQuMzc0ODg5MVBST0dSQU1NQVRJQ0RWMzYwL0IzNTMyNzM5Ni40NDE2MDQ1NDQ7ZGNfdHJrX2FpZD02MzQ5Mjk5Nzc7ZGNfdHJrX2NpZD0yNTA5ODUwNDQ7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBNkNqTUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaE1JalpqemkxaW9Bb3lwMEFHd0F0RG53T2tEUURzUXdOYS1BVTNFYS1OODJhc21oRk11Tlpkb1ZoRT07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNDeVo0enBSMmp4SmZRMXZ5Q1F5dWR3UzVZdDVjbFlFcmFHQTdKVWkzYktVWFBEdjk0UFRwRGJ3LV84Y0M3dmVxUUZCMk8za091MVhyM2UzZztlcHM9QUhhczhjQWRObFJoazlHZ2hZV2JYYnJrRTV1ZzQtMVZ2cVgyc0hzWFVrQUtBTlRoVzFkMXk5eVdZSno2QXBfanFIUEl1WjZtd0RoRkNfTDl1ZDlWSXJMa01aM2lUakNISHJiSTJGQzNiRmt3VGFfMEMtQUxWRnBUO2NpZD1DQUVTT09EMnFnR2FlRGtGRHVReEJJT1VFbXNqT1FqMkp2eE45MWFTWHJGenlJa2dJNnQxeWQ5MjVPX0JtdFZzTlh6bnBTc2dXLUVkdmcyTjtkY19wdWJpZD02P2h0dHA6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL04zOTg2MDQuMzc0ODg5MVBST0dSQU1NQVRJQ0RWMzYwL0IzNTMyNzM5Ni40NDE2MDQ1NDQ7ZGNfdHJrX2FpZD02MzQ5Mjk5Nzc7ZGNfdHJrX2NpZD0yNTA5ODUwNDQ7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07Z2Rwcj0ke0dEUFJ9O2dkcHJfY29uc2VudD0ke0dEUFJfQ09OU0VOVF83NTV9O2x0ZD07ZGNfdGR2PTEmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNjQ3Mjc2MDQ1sBP1ntAhuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxYIAxgBIAEoATABOAFAAUgBUAFYAWACoBcBqRdJT7IbLTDu6boXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIkc7O2O3YkwMVayVjAR1YZCHLEAEYAiAAEgLz0_D_BwE&num=2&cid=CAASFeRo8pBEl-PCrnrSEZuX3rrL1ZgYyw&ad_cpn=%5BCPN%5D&sig=AOD64_1_NMROaVncJMulXL6QDmz_sVV2kA&ctype=110&video_id=ItRgskRdQ-I&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - button [ref=e1238]:
+                  - generic [ref=e1242]:
+                    - img
+              - generic [ref=e1246]:
+                - generic [ref=e1247]:
+                  - generic [ref=e1248]:
+                    - link "Your beauty favourites, fairly priced every day, so you can treat yourself with confidence" [ref=e1251]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cr0LddnXTaZG7D-vKjLsP2MiF2QyW8f3phQGkic3b-hVkEAIgAGC7nseD2AqCARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABuOjH9QKpAmzJ7BqrLLY-qAMEyAMKqgTIAk_QccwB5nJDCTfupOchrmStZIGxH7zaDikdxTCm077XWV1kUr-4BD2en3sCu0r6ZJiS_EGutsz6BuaqQo46WG6w76VgxULvROlnsYXAJFZLZ6w8Cj3ZW5XhPxSJCD3eKG6evIYb9nH6fKVc3MZDc6I57Qxkd-eMw5KqGsFAEAENsQSMAlhiEKtMpl8WFkXt5h126rMG6yYOpb7uaXTe96kVMOT7YcZhuY-qCwKsvvBdfD6MLdCfgd2z2RbfHyUSdcXzUnSR0ps87g0y9PQfuoATbHSqtF2bXrrmcx84Tdn8VE5dSCVFRvRmfc1XQxIQMR0XPgJW9OEBFv-tzdoWMwawuZ8HV2WgWVT9aYz7NU1e8sTxslOUljAEfkSdvSSeon900Bi7VjCe1Cd7WEA-xUHjMM_qJO50WYXfc4ra2RM4rseufRumlyyIBY2Y84tYkgUICBN4qfvVigGgBqEBgAewl7iKAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH5ryxAqgHyrqxAqgH_bKxAqgH97ixAqgH-LixAqgHyM-xAqgHyc-xAqgHreCxAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLSXRSZ3NrUmRRLUmoCAHSCDcIgMGAEBABGF4yCKKCgICAgKAIOhKAwoCAgJCABoDAgICAgICAAipI2aDSNVAUWPi7ztjt2JMDmgklaHR0cDovL2pvaG5sZXdpcy5jb20vYmVhdXR5L2M1MDAwMDI5NrEJT9BfIcyWb6HICRfICY8ByAnCAboLPQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIC2AIBqAEB2AEDgAIBiAIFugMFdmlicnXQCxLgCwHSDAIQAdoMJQoKEPCiz7Ckx7WKEhICAQMaDRiNmPOLWCC40-Gx7AVAAUoCEB-aDQESqg0CR0LIDQHSDcMHaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL04zOTg2MDQuMzc0ODg5MVBST0dSQU1NQVRJQ0RWMzYwL0IzNTMyNzM5Ni40NDE2MDQ1NDQ7ZGNfdHJrX2FpZD02MzQ5Mjk5Nzc7ZGNfdHJrX2NpZD0yNTA5ODUwNDQ7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBNkNqTUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaE1JalpqemkxaW9Bb3lwMEFHd0F0RG53T2tEUURzUXdOYS1BVTNFYS1OODJhc21oRk11Tlpkb1ZoRT07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNDeVo0enBSMmp4SmZRMXZ5Q1F5dWR3UzVZdDVjbFlFcmFHQTdKVWkzYktVWFBEdjk0UFRwRGJ3LV84Y0M3dmVxUUZCMk8za091MVhyM2UzZztlcHM9QUhhczhjQWRObFJoazlHZ2hZV2JYYnJrRTV1ZzQtMVZ2cVgyc0hzWFVrQUtBTlRoVzFkMXk5eVdZSno2QXBfanFIUEl1WjZtd0RoRkNfTDl1ZDlWSXJMa01aM2lUakNISHJiSTJGQzNiRmt3VGFfMEMtQUxWRnBUO2NpZD1DQUVTT09EMnFnR2FlRGtGRHVReEJJT1VFbXNqT1FqMkp2eE45MWFTWHJGenlJa2dJNnQxeWQ5MjVPX0JtdFZzTlh6bnBTc2dXLUVkdmcyTjtkY19wdWJpZD02P2h0dHA6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL04zOTg2MDQuMzc0ODg5MVBST0dSQU1NQVRJQ0RWMzYwL0IzNTMyNzM5Ni40NDE2MDQ1NDQ7ZGNfdHJrX2FpZD02MzQ5Mjk5Nzc7ZGNfdHJrX2NpZD0yNTA5ODUwNDQ7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07Z2Rwcj0ke0dEUFJ9O2dkcHJfY29uc2VudD0ke0dEUFJfQ09OU0VOVF83NTV9O2x0ZD07ZGNfdGR2PTEmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNjQ3Mjc2MDQ1sBP1ntAhuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxYIAxgBIAEoATABOAFAAUgBUAFYAWACoBcBqRdJT7IbLTDu6boXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIkc7O2O3YkwMVayVjAR1YZCHLEAEYAiAAEgLz0_D_BwE&num=2&cid=CAASFeRo8pBEl-PCrnrSEZuX3rrL1ZgYyw&ad_cpn=%5BCPN%5D&sig=AOD64_1_NMROaVncJMulXL6QDmz_sVV2kA&ctype=110&video_id=ItRgskRdQ-I&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - link "Never Knowingly Undersold" [ref=e1254]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cr0LddnXTaZG7D-vKjLsP2MiF2QyW8f3phQGkic3b-hVkEAIgAGC7nseD2AqCARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABuOjH9QKpAmzJ7BqrLLY-qAMEyAMKqgTIAk_QccwB5nJDCTfupOchrmStZIGxH7zaDikdxTCm077XWV1kUr-4BD2en3sCu0r6ZJiS_EGutsz6BuaqQo46WG6w76VgxULvROlnsYXAJFZLZ6w8Cj3ZW5XhPxSJCD3eKG6evIYb9nH6fKVc3MZDc6I57Qxkd-eMw5KqGsFAEAENsQSMAlhiEKtMpl8WFkXt5h126rMG6yYOpb7uaXTe96kVMOT7YcZhuY-qCwKsvvBdfD6MLdCfgd2z2RbfHyUSdcXzUnSR0ps87g0y9PQfuoATbHSqtF2bXrrmcx84Tdn8VE5dSCVFRvRmfc1XQxIQMR0XPgJW9OEBFv-tzdoWMwawuZ8HV2WgWVT9aYz7NU1e8sTxslOUljAEfkSdvSSeon900Bi7VjCe1Cd7WEA-xUHjMM_qJO50WYXfc4ra2RM4rseufRumlyyIBY2Y84tYkgUICBN4qfvVigGgBqEBgAewl7iKAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH5ryxAqgHyrqxAqgH_bKxAqgH97ixAqgH-LixAqgHyM-xAqgHyc-xAqgHreCxAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLSXRSZ3NrUmRRLUmoCAHSCDcIgMGAEBABGF4yCKKCgICAgKAIOhKAwoCAgJCABoDAgICAgICAAipI2aDSNVAUWPi7ztjt2JMDmgklaHR0cDovL2pvaG5sZXdpcy5jb20vYmVhdXR5L2M1MDAwMDI5NrEJT9BfIcyWb6HICRfICY8ByAnCAboLPQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIC2AIBqAEB2AEDgAIBiAIFugMFdmlicnXQCxLgCwHSDAIQAdoMJQoKEPCiz7Ckx7WKEhICAQMaDRiNmPOLWCC40-Gx7AVAAUoCEB-aDQESqg0CR0LIDQHSDcMHaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL04zOTg2MDQuMzc0ODg5MVBST0dSQU1NQVRJQ0RWMzYwL0IzNTMyNzM5Ni40NDE2MDQ1NDQ7ZGNfdHJrX2FpZD02MzQ5Mjk5Nzc7ZGNfdHJrX2NpZD0yNTA5ODUwNDQ7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBNkNqTUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaE1JalpqemkxaW9Bb3lwMEFHd0F0RG53T2tEUURzUXdOYS1BVTNFYS1OODJhc21oRk11Tlpkb1ZoRT07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNDeVo0enBSMmp4SmZRMXZ5Q1F5dWR3UzVZdDVjbFlFcmFHQTdKVWkzYktVWFBEdjk0UFRwRGJ3LV84Y0M3dmVxUUZCMk8za091MVhyM2UzZztlcHM9QUhhczhjQWRObFJoazlHZ2hZV2JYYnJrRTV1ZzQtMVZ2cVgyc0hzWFVrQUtBTlRoVzFkMXk5eVdZSno2QXBfanFIUEl1WjZtd0RoRkNfTDl1ZDlWSXJMa01aM2lUakNISHJiSTJGQzNiRmt3VGFfMEMtQUxWRnBUO2NpZD1DQUVTT09EMnFnR2FlRGtGRHVReEJJT1VFbXNqT1FqMkp2eE45MWFTWHJGenlJa2dJNnQxeWQ5MjVPX0JtdFZzTlh6bnBTc2dXLUVkdmcyTjtkY19wdWJpZD02P2h0dHA6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL04zOTg2MDQuMzc0ODg5MVBST0dSQU1NQVRJQ0RWMzYwL0IzNTMyNzM5Ni40NDE2MDQ1NDQ7ZGNfdHJrX2FpZD02MzQ5Mjk5Nzc7ZGNfdHJrX2NpZD0yNTA5ODUwNDQ7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07Z2Rwcj0ke0dEUFJ9O2dkcHJfY29uc2VudD0ke0dEUFJfQ09OU0VOVF83NTV9O2x0ZD07ZGNfdGR2PTEmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNjQ3Mjc2MDQ1sBP1ntAhuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxYIAxgBIAEoATABOAFAAUgBUAFYAWACoBcBqRdJT7IbLTDu6boXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIkc7O2O3YkwMVayVjAR1YZCHLEAEYAiAAEgLz0_D_BwE&num=2&cid=CAASFeRo8pBEl-PCrnrSEZuX3rrL1ZgYyw&ad_cpn=%5BCPN%5D&sig=AOD64_1_NMROaVncJMulXL6QDmz_sVV2kA&ctype=110&video_id=ItRgskRdQ-I&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - generic [ref=e1255]:
+                      - button "John Lewis" [ref=e1259]
+                      - generic [ref=e1263]:
+                        - generic [ref=e1264]: Sponsored
+                        - text: ·
+                      - generic [ref=e1266]: John Lewis
+                  - button "My Ad Center" [ref=e1269]:
+                    - generic [ref=e1273]:
+                      - img
+                - generic [ref=e1279]:
+                  - link "Watch" [ref=e1282]:
+                    - /url: /watch?v=ItRgskRdQ-I
+                    - generic [ref=e1283]: Watch
+                  - link "Shop now" [ref=e1289]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cr0LddnXTaZG7D-vKjLsP2MiF2QyW8f3phQGkic3b-hVkEAIgAGC7nseD2AqCARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABuOjH9QKpAmzJ7BqrLLY-qAMEyAMKqgTIAk_QccwB5nJDCTfupOchrmStZIGxH7zaDikdxTCm077XWV1kUr-4BD2en3sCu0r6ZJiS_EGutsz6BuaqQo46WG6w76VgxULvROlnsYXAJFZLZ6w8Cj3ZW5XhPxSJCD3eKG6evIYb9nH6fKVc3MZDc6I57Qxkd-eMw5KqGsFAEAENsQSMAlhiEKtMpl8WFkXt5h126rMG6yYOpb7uaXTe96kVMOT7YcZhuY-qCwKsvvBdfD6MLdCfgd2z2RbfHyUSdcXzUnSR0ps87g0y9PQfuoATbHSqtF2bXrrmcx84Tdn8VE5dSCVFRvRmfc1XQxIQMR0XPgJW9OEBFv-tzdoWMwawuZ8HV2WgWVT9aYz7NU1e8sTxslOUljAEfkSdvSSeon900Bi7VjCe1Cd7WEA-xUHjMM_qJO50WYXfc4ra2RM4rseufRumlyyIBY2Y84tYkgUICBN4qfvVigGgBqEBgAewl7iKAZAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH5ryxAqgHyrqxAqgH_bKxAqgH97ixAqgH-LixAqgHyM-xAqgHyc-xAqgHreCxAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLSXRSZ3NrUmRRLUmoCAHSCDcIgMGAEBABGF4yCKKCgICAgKAIOhKAwoCAgJCABoDAgICAgICAAipI2aDSNVAUWPi7ztjt2JMDmgklaHR0cDovL2pvaG5sZXdpcy5jb20vYmVhdXR5L2M1MDAwMDI5NrEJT9BfIcyWb6HICRfICY8ByAnCAboLPQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIC2AIBqAEB2AEDgAIBiAIFugMFdmlicnXQCxLgCwHSDAIQAdoMJQoKEPCiz7Ckx7WKEhICAQMaDRiNmPOLWCC40-Gx7AVAAUoCEB-aDQESqg0CR0LIDQHSDcMHaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL04zOTg2MDQuMzc0ODg5MVBST0dSQU1NQVRJQ0RWMzYwL0IzNTMyNzM5Ni40NDE2MDQ1NDQ7ZGNfdHJrX2FpZD02MzQ5Mjk5Nzc7ZGNfdHJrX2NpZD0yNTA5ODUwNDQ7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBNkNqTUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaE1JalpqemkxaW9Bb3lwMEFHd0F0RG53T2tEUURzUXdOYS1BVTNFYS1OODJhc21oRk11Tlpkb1ZoRT07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNDeVo0enBSMmp4SmZRMXZ5Q1F5dWR3UzVZdDVjbFlFcmFHQTdKVWkzYktVWFBEdjk0UFRwRGJ3LV84Y0M3dmVxUUZCMk8za091MVhyM2UzZztlcHM9QUhhczhjQWRObFJoazlHZ2hZV2JYYnJrRTV1ZzQtMVZ2cVgyc0hzWFVrQUtBTlRoVzFkMXk5eVdZSno2QXBfanFIUEl1WjZtd0RoRkNfTDl1ZDlWSXJMa01aM2lUakNISHJiSTJGQzNiRmt3VGFfMEMtQUxWRnBUO2NpZD1DQUVTT09EMnFnR2FlRGtGRHVReEJJT1VFbXNqT1FqMkp2eE45MWFTWHJGenlJa2dJNnQxeWQ5MjVPX0JtdFZzTlh6bnBTc2dXLUVkdmcyTjtkY19wdWJpZD02P2h0dHA6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL04zOTg2MDQuMzc0ODg5MVBST0dSQU1NQVRJQ0RWMzYwL0IzNTMyNzM5Ni40NDE2MDQ1NDQ7ZGNfdHJrX2FpZD02MzQ5Mjk5Nzc7ZGNfdHJrX2NpZD0yNTA5ODUwNDQ7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07Z2Rwcj0ke0dEUFJ9O2dkcHJfY29uc2VudD0ke0dEUFJfQ09OU0VOVF83NTV9O2x0ZD07ZGNfdGR2PTEmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNjQ3Mjc2MDQ1sBP1ntAhuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxYIAxgBIAEoATABOAFAAUgBUAFYAWACoBcBqRdJT7IbLTDu6boXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIkc7O2O3YkwMVayVjAR1YZCHLEAEYAiAAEgLz0_D_BwE&num=2&cid=CAASFeRo8pBEl-PCrnrSEZuX3rrL1ZgYyw&ad_cpn=%5BCPN%5D&sig=AOD64_1_NMROaVncJMulXL6QDmz_sVV2kA&ctype=110&video_id=ItRgskRdQ-I&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - generic [ref=e1290]: Shop now
+            - generic [ref=e1295]:
+              - link [ref=e1297] [cursor=pointer]:
+                - /url: /watch?v=4-LwodVujTg&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1299] [cursor=pointer]:
+                - generic [ref=e1300]:
+                  - generic [ref=e1301]:
+                    - 'heading "Get started with end-to-end testing: Playwright | Episode 1 - Introduction 53 seconds" [level=3] [ref=e1302]':
+                      - 'link "Get started with end-to-end testing: Playwright | Episode 1 - Introduction 53 seconds" [ref=e1303]':
+                        - /url: /watch?v=4-LwodVujTg&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: "Get started with end-to-end testing: Playwright | Episode 1 - Introduction"
+                    - button "Action menu" [ref=e1307]:
+                      - generic [ref=e1310]:
+                        - img
+                  - generic [ref=e1313]:
+                    - generic [ref=e1314]: 62K views
+                    - generic [ref=e1315]: •2 years ago
+                - generic [ref=e1316]:
+                  - link "Go to channel Visual Studio Code" [ref=e1317]:
+                    - /url: /@code
+                  - generic [ref=e1318]:
+                    - link "Visual Studio Code" [ref=e1322]:
+                      - /url: /@code
+                    - img "Verified" [ref=e1325]:
+                      - generic [ref=e1328]:
+                        - img
+                - generic [ref=e1329]:
+                  - generic [ref=e1330]: "Introduction to the series, Get started with end to end testing: Playwright. Playwright is an an open source, end to end testing ..."
+                  - tooltip "tooltip"
+                - img "Closed captions" [ref=e1333]:
+                  - generic [ref=e1334]: CC
+                - generic [ref=e1337]:
+                  - generic [ref=e1338]:
+                    - generic [ref=e1342]: 4 chapters
+                    - 'button "Welcome & Intro | End-to-End Testing Series Intro | How Playwright Works | Up Next: Getting Started" [ref=e1343]'
+                  - button "More" [ref=e1348]:
+                    - generic [ref=e1352]:
+                      - img
+            - generic [ref=e1357]:
+              - link [ref=e1359] [cursor=pointer]:
+                - /url: /watch?v=X08AwI35xdo&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1361] [cursor=pointer]:
+                - generic [ref=e1362]:
+                  - generic [ref=e1363]:
+                    - 'heading "Playwright vs Selenium: What Advantages Make Playwright the Winner in Automation Testing Battle 🏆 11 minutes, 18 seconds" [level=3] [ref=e1364]':
+                      - 'link "Playwright vs Selenium: What Advantages Make Playwright the Winner in Automation Testing Battle 🏆 11 minutes, 18 seconds" [ref=e1365]':
+                        - /url: /watch?v=X08AwI35xdo&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: "Playwright vs Selenium: What Advantages Make Playwright the Winner in Automation Testing Battle 🏆"
+                    - button "Action menu" [ref=e1369]:
+                      - generic [ref=e1372]:
+                        - img
+                  - generic [ref=e1375]:
+                    - generic [ref=e1376]: 76K views
+                    - generic [ref=e1377]: •2 years ago
+                - generic [ref=e1378]:
+                  - link "Go to channel Execute Automation" [ref=e1379]:
+                    - /url: /@ExecuteAutomation
+                  - link "Execute Automation" [ref=e1384]:
+                    - /url: /@ExecuteAutomation
+                - generic [ref=e1385]:
+                  - generic [ref=e1386]: Discover the ultimate winner in the automation battle as we explore the compelling advantages that propel Playwright to victory ...
+                  - tooltip "tooltip"
+                - img "4K" [ref=e1389]:
+                  - generic [ref=e1390]: 4K
+                - generic [ref=e1393]:
+                  - generic [ref=e1394]:
+                    - generic [ref=e1398]: 11 chapters
+                    - button "Introduction | Playwright Modern and Speed | Native Parallel execution support | Auto-waiting Mechanism | Native Playwright Tests | Reporting and Custom Reporting | Playwright Configurations | Wide Range of Testing supports | UI Mode, CodeGen, VSCode plugin, Trace viewer and more | ARIA locator support | Playwright frequent releases and more ..." [ref=e1399]
+                  - button "More" [ref=e1404]:
+                    - generic [ref=e1408]:
+                      - img
+            - generic [ref=e1413]:
+              - link [ref=e1415] [cursor=pointer]:
+                - /url: /@Playwrightdev
+              - generic [ref=e1418]:
+                - link "Playwright @Playwrightdev•32.3K subscribers Playwright enables reliable end-to-end testing for modern web apps. - Any browser, any platform, one API - Resilient, no flaky ..." [ref=e1419] [cursor=pointer]:
+                  - /url: /@Playwrightdev
+                  - generic [ref=e1420]:
+                    - generic [ref=e1424]: Playwright
+                    - generic [ref=e1425]: "@Playwrightdev•32.3K subscribers"
+                    - generic [ref=e1426]: Playwright enables reliable end-to-end testing for modern web apps. - Any browser, any platform, one API - Resilient, no flaky ...
+                - link "Subscribe" [ref=e1431] [cursor=pointer]:
+                  - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253Dplaywright%252Btesting%26continue_action%3DQUFFLUhqa0tZeXZTdDVMQlctMWYyYW9CMmpjRk1qVy1TZ3xBQ3Jtc0tucWJ5bDVnQ0JNNmRxN2h5YzljZW0xWm8wVk9WeDNPWGlNV2VSd0dnWGM4NmtnT3RWX0tLdHVNc0xsQ09LdWUybHB2alJhZXRYdkFZSzMwU21veXVkSVBuNGJScGJKVEZsU0hXOV8td01HbUxHaV9HYnVMWERRYzlBQ29MVktuQ2c3WlliRVNxV1o1YzFySlFWZ0Y0MFlQNDNvRXV3ajJ6bThRUWpnRk1SQjRrbHpIdjNTdzJzZ0lzdlpXQm51cVlpZEpJeUM&hl=en
+                  - generic [ref=e1432]: Subscribe
+            - generic [ref=e1437]:
+              - link [ref=e1439] [cursor=pointer]:
+                - /url: /watch?v=rjbaIVOGfyo&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1441] [cursor=pointer]:
+                - generic [ref=e1442]:
+                  - generic [ref=e1443]:
+                    - heading "Test like a pro with Playwright and GitHub Copilot 14 minutes, 24 seconds" [level=3] [ref=e1444]:
+                      - link "Test like a pro with Playwright and GitHub Copilot 14 minutes, 24 seconds" [ref=e1445]:
+                        - /url: /watch?v=rjbaIVOGfyo&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: Test like a pro with Playwright and GitHub Copilot
+                    - button "Action menu" [ref=e1449]:
+                      - generic [ref=e1452]:
+                        - img
+                  - generic [ref=e1455]:
+                    - generic [ref=e1456]: 35K views
+                    - generic [ref=e1457]: •1 year ago
+                - generic [ref=e1458]:
+                  - link "Go to channel Visual Studio Code" [ref=e1459]:
+                    - /url: /@code
+                  - generic [ref=e1460]:
+                    - link "Visual Studio Code" [ref=e1464]:
+                      - /url: /@code
+                    - img "Verified" [ref=e1467]:
+                      - generic [ref=e1470]:
+                        - img
+                - generic [ref=e1471]:
+                  - generic [ref=e1472]: Join Debbie as she walks you through creating end-to-end tests using Playwright's powerful built-in code generator. Discover how ...
+                  - tooltip "tooltip"
+                - generic [ref=e1475]:
+                  - generic [ref=e1476]:
+                    - generic [ref=e1480]: 19 chapters
+                    - button [ref=e1481]
+                  - button "More" [ref=e1486]:
+                    - generic [ref=e1490]:
+                      - img
+            - generic [ref=e1495]:
+              - link [ref=e1497] [cursor=pointer]:
+                - /url: /watch?v=vHmE_xPic2Q&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1499] [cursor=pointer]:
+                - generic [ref=e1500]:
+                  - generic [ref=e1501]:
+                    - heading "Playwright MCP - How to use AI for Manual Testing 26 minutes" [level=3] [ref=e1502]:
+                      - link "Playwright MCP - How to use AI for Manual Testing 26 minutes" [ref=e1503]:
+                        - /url: /watch?v=vHmE_xPic2Q&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: Playwright MCP - How to use AI for Manual Testing
+                    - button "Action menu" [ref=e1507]:
+                      - generic [ref=e1510]:
+                        - img
+                  - generic [ref=e1513]:
+                    - generic [ref=e1514]: 23K views
+                    - generic [ref=e1515]: •5 months ago
+                - generic [ref=e1516]:
+                  - link "Go to channel Codemify" [ref=e1517]:
+                    - /url: /@Codemify
+                  - link "Codemify" [ref=e1522]:
+                    - /url: /@Codemify
+                - generic [ref=e1523]:
+                  - text: "Book your free *QA career consultation with Sergii*: https://calendly.com/codemify/consultation 1 week *Introduction to Manual QA ..."
+                  - tooltip "tooltip"
+                - img "4K" [ref=e1526]:
+                  - generic [ref=e1527]: 4K
+                - generic [ref=e1530]:
+                  - generic [ref=e1531]:
+                    - generic [ref=e1535]: 25 chapters
+                    - button [ref=e1536]
+                  - button "More" [ref=e1541]:
+                    - generic [ref=e1545]:
+                      - img
+            - generic [ref=e1550]:
+              - link [ref=e1552] [cursor=pointer]:
+                - /url: /watch?v=5XIZPqKkdBA&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1554] [cursor=pointer]:
+                - generic [ref=e1555]:
+                  - generic [ref=e1556]:
+                    - heading "How to Generate Tests in Playwright with the VS Code Extension 5 minutes, 5 seconds" [level=3] [ref=e1557]:
+                      - link "How to Generate Tests in Playwright with the VS Code Extension 5 minutes, 5 seconds" [ref=e1558]:
+                        - /url: /watch?v=5XIZPqKkdBA&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: How to Generate Tests in Playwright with the VS Code Extension
+                    - button "Action menu" [ref=e1562]:
+                      - generic [ref=e1565]:
+                        - img
+                  - generic [ref=e1568]:
+                    - generic [ref=e1569]: 34K views
+                    - generic [ref=e1570]: •2 years ago
+                - generic [ref=e1571]:
+                  - link "Go to channel Playwright" [ref=e1572]:
+                    - /url: /@Playwrightdev
+                  - link "Playwright" [ref=e1577]:
+                    - /url: /@Playwrightdev
+                - generic [ref=e1578]:
+                  - generic [ref=e1579]: Playwright will record your actions and generate the test code directly in VS Code. You can also generate assertions by choosing ...
+                  - tooltip "tooltip"
+                - generic [ref=e1582]:
+                  - generic [ref=e1583]:
+                    - generic [ref=e1587]: 8 chapters
+                    - button "Intro | Testing | Generating Tests | Add to Cart | assert | assert by | test | complete test" [ref=e1588]
+                  - button "More" [ref=e1593]:
+                    - generic [ref=e1597]:
+                      - img
+            - generic [ref=e1602]:
+              - link [ref=e1604] [cursor=pointer]:
+                - /url: /watch?v=I9kO6-yPkfM&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1606] [cursor=pointer]:
+                - generic [ref=e1607]:
+                  - generic [ref=e1608]:
+                    - heading "Claude Code + Playwright = INSANE Browser Automations 13 minutes, 49 seconds" [level=3] [ref=e1609]:
+                      - link "Claude Code + Playwright = INSANE Browser Automations 13 minutes, 49 seconds" [ref=e1610]:
+                        - /url: /watch?v=I9kO6-yPkfM&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: Claude Code + Playwright = INSANE Browser Automations
+                    - button "Action menu" [ref=e1614]:
+                      - generic [ref=e1617]:
+                        - img
+                  - generic [ref=e1620]:
+                    - generic [ref=e1621]: 77K views
+                    - generic [ref=e1622]: •4 weeks ago
+                - generic [ref=e1623]:
+                  - link "Go to channel Chase AI" [ref=e1624]:
+                    - /url: /@Chase-H-AI
+                  - link "Chase AI" [ref=e1629]:
+                    - /url: /@Chase-H-AI
+                - generic [ref=e1630]:
+                  - text: Master Claude Code, Build Your Agency, Land Your First Client⚡ https://www.skool.com/chase-ai FREE community with tons of ...
+                  - tooltip "tooltip"
+                - img "4K" [ref=e1633]:
+                  - generic [ref=e1634]: 4K
+                - generic [ref=e1637]:
+                  - generic [ref=e1638]:
+                    - generic [ref=e1642]: Matching chapter
+                    - button "0:00 Playwright CLI Demo" [ref=e1643]
+                  - button "More" [ref=e1648]:
+                    - generic [ref=e1652]:
+                      - img
+            - generic [ref=e1657]:
+              - link [ref=e1659] [cursor=pointer]:
+                - /url: /watch?v=mQmcIBMsc38&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+              - generic [ref=e1661] [cursor=pointer]:
+                - generic [ref=e1662]:
+                  - generic [ref=e1663]:
+                    - heading "How to Run Tests in Playwright with the VS Code Extension 5 minutes, 37 seconds" [level=3] [ref=e1664]:
+                      - link "How to Run Tests in Playwright with the VS Code Extension 5 minutes, 37 seconds" [ref=e1665]:
+                        - /url: /watch?v=mQmcIBMsc38&pp=ygUScGxheXdyaWdodCB0ZXN0aW5n
+                        - text: How to Run Tests in Playwright with the VS Code Extension
+                    - button "Action menu" [ref=e1669]:
+                      - generic [ref=e1672]:
+                        - img
+                  - generic [ref=e1675]:
+                    - generic [ref=e1676]: 18K views
+                    - generic [ref=e1677]: •1 year ago
+                - generic [ref=e1678]:
+                  - link "Go to channel Playwright" [ref=e1679]:
+                    - /url: /@Playwrightdev
+                  - link "Playwright" [ref=e1684]:
+                    - /url: /@Playwrightdev
+                - generic [ref=e1685]:
+                  - generic [ref=e1686]: In this video let's look at how to run tests in Playwright with the VS Code Extension and showcase how you can easily select which ...
+                  - tooltip "tooltip"
